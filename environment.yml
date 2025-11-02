@@ -1,0 +1,11 @@
+name: rcmip3.0-paper
+channels:
+  - conda-forge
+  - nodefaults
+dependencies:
+  - python
+  - jupyter
+  - jupytext
+  - matplotlib
+  - numpy
+  - pandas

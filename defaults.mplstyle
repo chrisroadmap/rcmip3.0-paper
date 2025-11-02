@@ -1,0 +1,16 @@
+font.size           : 7
+axes.titlesize      : 7
+font.family         : Arial
+ytick.direction     : out
+ytick.minor.visible : True
+ytick.major.right   : False
+ytick.right         : False
+xtick.direction     : out
+xtick.minor.visible : True
+xtick.major.top     : False
+xtick.top           : False
+axes.spines.top     : False
+axes.spines.right   : False
+axes.spines.bottom  : True
+axes.spines.left    : True
+figure.dpi          : 150
